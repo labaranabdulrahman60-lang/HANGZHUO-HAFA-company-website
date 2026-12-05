@@ -4,65 +4,175 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0A1A3A">
-<meta name="description" content="Contact HANGZHOU HAFA TRADING CO., LTD. for shipping, sourcing, inspection and business consulting.">
+<meta name="description" content="Digital contact card for HANGZHOU HAFA TRADING CO., LTD. — shipping, sourcing, inspection and business consulting. Save contact, WhatsApp, or email us directly.">
 <meta property="og:title" content="Contact | HANGZHOU HAFA TRADING CO., LTD.">
 <meta property="og:description" content="Connect with our team in Hangzhou, China.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hangzhouhafatradingco.ltd/contact-card.html">
 <title>Contact | HANGZHOU HAFA TRADING CO., LTD.</title>
 <style>
-:root{--navy:#0A1A3A;--navy2:#12264A;--blue:#8BA5C4;--gold:#D4AF37;--white:#fff;--green:#25D366}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:28px 16px;display:grid;place-items:center;color:var(--white);font-family:Arial,Helvetica,sans-serif;background:radial-gradient(ellipse at top,rgba(139,165,196,.18),transparent 48%),linear-gradient(145deg,#07142d,var(--navy) 55%,#10264a)}
-.card{width:min(100%,520px);overflow:hidden;border:1px solid rgba(212,175,55,.55);border-radius:24px;background:rgba(18,38,74,.96);box-shadow:0 22px 70px rgba(0,0,0,.35)}
-header{text-align:center;padding:32px 26px 24px;background:linear-gradient(180deg,rgba(255,255,255,.045),transparent)}
-.logo{display:block;width:min(180px,55%);height:112px;object-fit:contain;margin:0 auto 18px}
+:root{
+  --navy:#0A1A3A;--navy2:#12264A;--navy3:#1A335C;
+  --blue:#8BA5C4;--blue-light:#A5BAD4;--blue-dark:#5A7A9E;
+  --gold:#D4AF37;--gold-light:#E5C765;
+  --white:#fff;--green:#25D366;
+  --shadow-lg:0 20px 40px rgba(10,26,58,.12);
+  --shadow-xl:0 30px 60px rgba(10,26,58,.15);
+  --transition:.3s cubic-bezier(.4,0,.2,1);
+  --font:-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body{
+  margin:0;min-height:100vh;padding:28px 16px;display:grid;place-items:center;
+  color:var(--white);font-family:var(--font);line-height:1.6;
+  background:
+    radial-gradient(ellipse at top,rgba(139,165,196,.18),transparent 48%),
+    linear-gradient(145deg,#07142d,var(--navy) 55%,#10264a);
+}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none;margin:0;padding:0}
+
+.card{
+  width:min(100%,540px);overflow:hidden;
+  border:1px solid rgba(212,175,55,.55);border-radius:24px;
+  background:rgba(18,38,74,.96);
+  box-shadow:var(--shadow-xl);
+  animation:fadeInUp .6s ease-out both;
+}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+
+header{
+  text-align:center;padding:32px 26px 24px;
+  background:linear-gradient(180deg,rgba(255,255,255,.045),transparent);
+}
+.logo{width:min(200px,60%);height:118px;object-fit:contain;margin:0 auto 18px}
 .eyebrow{margin:0 0 10px;color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
-h1{margin:0 auto;max-width:390px;font-size:clamp(21px,5vw,27px);line-height:1.25;letter-spacing:.035em}
+h1{margin:0 auto;max-width:400px;font-size:clamp(21px,5vw,27px);line-height:1.25;letter-spacing:.035em}
 .tagline{margin:12px 0 0;color:#D7DFEA;font-size:14px;line-height:1.6}
 .gold-line{width:58px;height:2px;margin:22px auto 0;background:var(--gold)}
-.content{padding:0 26px 28px}.section-title{margin:22px 0 12px;color:var(--gold);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
-.services{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0;padding:0;list-style:none}
-.services li{min-height:64px;display:flex;align-items:center;padding:12px;border:1px solid rgba(139,165,196,.24);border-radius:12px;color:#F4F7FB;font-size:13px;line-height:1.4;background:rgba(255,255,255,.035)}
-.contact-list{display:grid;gap:9px}.contact-link,.address{display:block;padding:13px 14px;border:1px solid rgba(139,165,196,.22);border-radius:12px;color:white;text-decoration:none;background:rgba(255,255,255,.035);overflow-wrap:anywhere;font-size:14px;line-height:1.45}
-.contact-link span,.address span{display:block;margin-bottom:4px;color:var(--blue);font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
-.contact-link:hover{border-color:var(--gold)}.actions{display:grid;gap:10px;margin-top:18px}
-.button{display:block;padding:15px 18px;border-radius:12px;text-align:center;text-decoration:none;font-size:14px;font-weight:700}
-.whatsapp{color:#062714;background:var(--green)}.save{color:var(--navy);background:var(--gold)}
-footer{padding:18px 24px 22px;border-top:1px solid rgba(139,165,196,.18);color:var(--blue);text-align:center;font-size:11px;line-height:1.6}
-footer a{color:var(--gold);text-decoration:none}
-@media(max-width:390px){.services{grid-template-columns:1fr}header{padding-inline:20px}.content{padding-inline:20px}}
+
+.content{padding:0 26px 26px}
+.section-title{margin:22px 0 12px;color:var(--gold);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+
+.services{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.services li{
+  min-height:64px;display:flex;align-items:center;padding:12px;
+  border:1px solid rgba(139,165,196,.24);border-radius:12px;
+  color:#F4F7FB;font-size:13px;line-height:1.4;background:rgba(255,255,255,.035);
+}
+
+.contact-list{display:grid;gap:9px}
+.contact-link,.address{
+  display:block;padding:13px 14px;border:1px solid rgba(139,165,196,.22);
+  border-radius:12px;color:var(--white);background:rgba(255,255,255,.035);
+  overflow-wrap:anywhere;font-size:14px;line-height:1.45;
+  transition:border-color var(--transition),background var(--transition);
+}
+.contact-link span,.address span{
+  display:block;margin-bottom:4px;color:var(--blue);
+  font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
+}
+.contact-link:hover,.contact-link:focus-visible{border-color:var(--gold);background:rgba(255,255,255,.06);outline:none}
+.contact-link:focus-visible{box-shadow:0 0 0 3px rgba(212,175,55,.35)}
+
+.actions{display:grid;gap:10px;margin-top:18px}
+.button{
+  display:block;padding:15px 18px;border-radius:12px;text-align:center;
+  font-size:14px;font-weight:700;cursor:pointer;border:none;font-family:inherit;
+  transition:transform var(--transition),box-shadow var(--transition),background var(--transition);
+}
+.button:hover{transform:translateY(-1px)}
+.button:focus-visible{outline:2px solid var(--gold-light);outline-offset:3px}
+.whatsapp{color:#062714;background:var(--green)}
+.whatsapp:hover{background:#1EBE57;box-shadow:0 8px 25px rgba(37,211,102,.4)}
+.save{color:var(--navy);background:var(--gold)}
+.save:hover{background:var(--gold-light);box-shadow:0 8px 25px rgba(212,175,55,.4)}
+
+.qr-block{
+  margin-top:22px;padding:18px;border:1px solid rgba(212,175,55,.35);
+  border-radius:14px;background:rgba(255,255,255,.04);text-align:center;
+}
+.qr-block h2{
+  margin:0 0 12px;color:var(--gold);font-size:11px;font-weight:700;
+  letter-spacing:.16em;text-transform:uppercase;
+}
+.qr-frame{
+  display:inline-block;padding:12px;border-radius:10px;background:var(--white);
+  box-shadow:0 6px 20px rgba(0,0,0,.25);
+}
+.qr-frame img{display:block;width:180px;height:180px}
+.qr-caption{margin:12px 0 0;color:#C9D4E3;font-size:12px;line-height:1.5}
+
+footer{
+  padding:18px 24px 22px;border-top:1px solid rgba(139,165,196,.18);
+  color:var(--blue);text-align:center;font-size:11px;line-height:1.6;
+}
+footer a{color:var(--gold)}
+footer a:hover{text-decoration:underline}
+
+@media(max-width:390px){
+  .services{grid-template-columns:1fr}
+  header{padding-inline:20px}
+  .content{padding-inline:20px}
+  .qr-frame img{width:150px;height:150px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
 </style>
 </head>
 <body>
 <main class="card">
-<header>
-<img class="logo" src="hafa-logo-transparent.png.PNG" alt="HANGZHOU HAFA TRADING CO., LTD. logo">
-<p class="eyebrow">Your trusted China–Africa trade partner</p>
-<h1>HANGZHOU HAFA TRADING CO., LTD.</h1>
-<p class="tagline">Connecting businesses. Sourcing with confidence. Moving trade forward.</p>
-<div class="gold-line" aria-hidden="true"></div>
-</header>
-<section class="content" aria-label="Company information">
-<h2 class="section-title">Our Services</h2>
-<ul class="services">
-<li>International Shipping &amp; Logistics</li>
-<li>Product Sourcing</li>
-<li>Factory Verification &amp; Quality Inspection</li>
-<li>Business Consulting &amp; Market Access</li>
-</ul>
-<h2 class="section-title">Get in Touch</h2>
-<div class="contact-list">
-<a class="contact-link" href="tel:+8615168480830"><span>Phone / WhatsApp</span>+86 151 6848 0830</a>
-<a class="contact-link" href="tel:+8615168475954"><span>Second Phone</span>+86 151 6847 5954</a>
-<a class="contact-link" href="mailto:Hanalwi143.haa@gmail.com"><span>Email</span>Hanalwi143.haa@gmail.com</a>
-<a class="contact-link" href="mailto:alwifauziahamed@gmail.com"><span>Alternative Email</span>alwifauziahamed@gmail.com</a>
-<a class="contact-link" href="https://hangzhouhafatradingco.ltd" target="_blank" rel="noopener"><span>Website</span>hangzhouhafatradingco.ltd</a>
-<div class="address"><span>Business Address</span>萧山区经济技术开发区永泰丰广场1幢1112室<br>Yongtaifeng Plaza, Building 1, Room 1112, Xiaoshan District, Hangzhou, Zhejiang, China.</div>
-</div>
-<div class="actions">
-<a class="button whatsapp" href="https://wa.me/8615168480830" target="_blank" rel="noopener">Chat with us on WhatsApp</a>
-<a class="button save" href="contact.vcf" download="Hangzhou-Hafa-Contact.vcf">Save Contact</a>
-</div>
-</section>
-<footer>HANGZHOU HAFA TRADING CO., LTD.<br><a href="https://hangzhouhafatradingco.ltd" target="_blank" rel="noopener">hangzhouhafatradingco.ltd</a></footer>
+  <header>
+    <img class="logo" src="hafa-logo-transparent.png.PNG" alt="HANGZHOU HAFA TRADING CO., LTD. logo">
+    <p class="eyebrow">Your trusted China–Africa trade partner</p>
+    <h1>HANGZHOU HAFA TRADING CO., LTD.</h1>
+    <p class="tagline">Connecting businesses. Sourcing with confidence. Moving trade forward.</p>
+    <div class="gold-line" aria-hidden="true"></div>
+  </header>
+
+  <section class="content" aria-label="Company information">
+    <h2 class="section-title">Our Services</h2>
+    <ul class="services">
+      <li>International Shipping &amp; Logistics</li>
+      <li>Product Sourcing</li>
+      <li>Factory Verification &amp; Quality Inspection</li>
+      <li>Business Consulting &amp; Market Access</li>
+    </ul>
+
+    <h2 class="section-title">Get in Touch</h2>
+    <div class="contact-list">
+      <a class="contact-link" href="tel:+8615168480830"><span>Phone / WhatsApp</span>+86 151 6848 0830</a>
+      <a class="contact-link" href="tel:+8615168475954"><span>Second Phone</span>+86 151 6847 5954</a>
+      <a class="contact-link" href="mailto:info@hangzhouhafatradingco.ltd"><span>Email</span>info@hangzhouhafatradingco.ltd</a>
+      <a class="contact-link" href="https://hangzhouhafatradingco.ltd" target="_blank" rel="noopener"><span>Website</span>hangzhouhafatradingco.ltd</a>
+      <a class="contact-link" href="https://www.google.com/maps/search/?api=1&query=Yongtaifeng+Plaza+Building+1+Room+1112+Xiaoshan+District+Hangzhou+China" target="_blank" rel="noopener">
+        <span>Business Address</span>
+        萧山区经济技术开发区永泰丰广场1幢1112室<br>
+        Yongtaifeng Plaza, Building 1, Room 1112, Xiaoshan District, Hangzhou, Zhejiang, China
+      </a>
+    </div>
+
+    <div class="actions">
+      <a class="button whatsapp" href="https://wa.me/8615168480830" target="_blank" rel="noopener">Chat with us on WhatsApp</a>
+      <a class="button save" href="contact.vcf" download="Hangzhou-Hafa-Contact.vcf">Save Contact</a>
+    </div>
+
+    <div class="qr-block" aria-label="QR code linking to this contact card">
+      <h2>Scan to Share This Card</h2>
+      <div class="qr-frame">
+        <img src="contact-card-qr.svg" alt="QR code linking to the HANGZHOU HAFA contact card" width="180" height="180">
+      </div>
+      <p class="qr-caption">Point your phone camera at the code to open this contact card.</p>
+    </div>
+  </section>
+
+  <footer>
+    HANGZHOU HAFA TRADING CO., LTD.<br>
+    <a href="https://hangzhouhafatradingco.ltd" target="_blank" rel="noopener">hangzhouhafatradingco.ltd</a>
+  </footer>
 </main>
 </body>
 </html>

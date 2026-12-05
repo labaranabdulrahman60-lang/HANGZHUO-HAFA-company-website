@@ -4,175 +4,482 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0A1A3A">
-<meta name="description" content="Digital contact card for HANGZHOU HAFA TRADING CO., LTD. — shipping, sourcing, inspection and business consulting. Save contact, WhatsApp, or email us directly.">
+<meta name="description" content="Digital contact card for HANGZHOU HAFA TRADING CO., LTD. — shipping, sourcing, inspection and business consulting.">
 <meta property="og:title" content="Contact | HANGZHOU HAFA TRADING CO., LTD.">
 <meta property="og:description" content="Connect with our team in Hangzhou, China.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://hangzhouhafatradingco.ltd/contact-card.html">
 <title>Contact | HANGZHOU HAFA TRADING CO., LTD.</title>
 <style>
-:root{
-  --navy:#0A1A3A;--navy2:#12264A;--navy3:#1A335C;
-  --blue:#8BA5C4;--blue-light:#A5BAD4;--blue-dark:#5A7A9E;
-  --gold:#D4AF37;--gold-light:#E5C765;
-  --white:#fff;--green:#25D366;
-  --shadow-lg:0 20px 40px rgba(10,26,58,.12);
-  --shadow-xl:0 30px 60px rgba(10,26,58,.15);
-  --transition:.3s cubic-bezier(.4,0,.2,1);
-  --font:-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif;
-}
-*{box-sizing:border-box}
-html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
-body{
-  margin:0;min-height:100vh;padding:28px 16px;display:grid;place-items:center;
-  color:var(--white);font-family:var(--font);line-height:1.6;
-  background:
-    radial-gradient(ellipse at top,rgba(139,165,196,.18),transparent 48%),
-    linear-gradient(145deg,#07142d,var(--navy) 55%,#10264a);
-}
-img{max-width:100%;display:block}
-a{text-decoration:none;color:inherit}
-ul{list-style:none;margin:0;padding:0}
+    :root {
+        --navy: #0A1A3A;
+        --navy-light: #12264A;
+        --blue: #8BA5C4;
+        --blue-light: #A5BAD4;
+        --gold: #D4AF37;
+        --gold-light: #E5C765;
+        --white: #FFFFFF;
+        --gray-200: #E8E8E8;
+        --text-heading: #0A1A3A;
+        --text-body: #555555;
+        --green: #25D366;
+        --shadow-lg: 0 20px 40px rgba(10,26,58,0.12);
+        --shadow-xl: 0 30px 60px rgba(10,26,58,0.15);
+        --transition: 0.3s cubic-bezier(0.4,0,0.2,1);
+        --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    }
 
-.card{
-  width:min(100%,540px);overflow:hidden;
-  border:1px solid rgba(212,175,55,.55);border-radius:24px;
-  background:rgba(18,38,74,.96);
-  box-shadow:var(--shadow-xl);
-  animation:fadeInUp .6s ease-out both;
-}
-@keyframes fadeInUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+        font-family: var(--font);
+        background: var(--navy); /* Matches homepage deep navy */
+        color: var(--white);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+    }
 
-header{
-  text-align:center;padding:32px 26px 24px;
-  background:linear-gradient(180deg,rgba(255,255,255,.045),transparent);
-}
-.logo{width:min(200px,60%);height:118px;object-fit:contain;margin:0 auto 18px}
-.eyebrow{margin:0 0 10px;color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
-h1{margin:0 auto;max-width:400px;font-size:clamp(21px,5vw,27px);line-height:1.25;letter-spacing:.035em}
-.tagline{margin:12px 0 0;color:#D7DFEA;font-size:14px;line-height:1.6}
-.gold-line{width:58px;height:2px;margin:22px auto 0;background:var(--gold)}
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
 
-.content{padding:0 26px 26px}
-.section-title{margin:22px 0 12px;color:var(--gold);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+    /* ==========================================
+       HERO HEADER (Mimics Homepage Hero)
+       ========================================== */
+    .card-hero {
+        position: relative;
+        background: var(--navy);
+        padding: 3rem 1.5rem 2.5rem;
+        text-align: center;
+        overflow: hidden;
+        border-bottom: 2px solid var(--blue);
+    }
 
-.services{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.services li{
-  min-height:64px;display:flex;align-items:center;padding:12px;
-  border:1px solid rgba(139,165,196,.24);border-radius:12px;
-  color:#F4F7FB;font-size:13px;line-height:1.4;background:rgba(255,255,255,.035);
-}
+    /* Homepage route animation background */
+    .route-animation {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        display: flex;
+        align-items: center;
+        opacity: 0.15;
+        width: 80%;
+        z-index: 0;
+    }
+    .route-line {
+        flex-grow: 1;
+        height: 2px;
+        background: linear-gradient(90deg, var(--gold), var(--blue));
+        position: relative;
+        overflow: hidden;
+    }
+    .route-line::after {
+        content: '';
+        position: absolute;
+        top: -2px;
+        left: -50%;
+        width: 50%;
+        height: 6px;
+        background: linear-gradient(90deg, transparent, var(--gold-light), transparent);
+        animation: routeDash 3s linear infinite;
+    }
+    @keyframes routeDash {
+        0% { left: -50%; }
+        100% { left: 100%; }
+    }
+    .route-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--gold);
+        animation: dotPulse 2s ease-in-out infinite;
+        flex-shrink: 0;
+    }
+    @keyframes dotPulse {
+        0%, 100% { opacity: 0.4; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.5); }
+    }
 
-.contact-list{display:grid;gap:9px}
-.contact-link,.address{
-  display:block;padding:13px 14px;border:1px solid rgba(139,165,196,.22);
-  border-radius:12px;color:var(--white);background:rgba(255,255,255,.035);
-  overflow-wrap:anywhere;font-size:14px;line-height:1.45;
-  transition:border-color var(--transition),background var(--transition);
-}
-.contact-link span,.address span{
-  display:block;margin-bottom:4px;color:var(--blue);
-  font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
-}
-.contact-link:hover,.contact-link:focus-visible{border-color:var(--gold);background:rgba(255,255,255,.06);outline:none}
-.contact-link:focus-visible{box-shadow:0 0 0 3px rgba(212,175,55,.35)}
+    .hero-content {
+        position: relative;
+        z-index: 1;
+        animation: fadeInUp 0.8s ease-out both;
+    }
+    .logo {
+        width: 180px;
+        height: auto;
+        margin: 0 auto 1rem;
+        display: block;
+        filter: drop-shadow(0 4px 12px rgba(0,0,0,0.5));
+    }
+    .hero-title {
+        font-size: 1.4rem;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        margin-bottom: 0.5rem;
+        color: var(--white);
+    }
+    .hero-badge {
+        display: inline-block;
+        background: rgba(139,165,196,0.12);
+        border: 1px solid rgba(139,165,196,0.3);
+        padding: 0.35rem 1rem;
+        border-radius: 50px;
+        font-size: 0.7rem;
+        color: var(--gold);
+        font-weight: 600;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        margin-bottom: 1rem;
+    }
+    .hero-tagline {
+        font-size: 0.9rem;
+        color: rgba(255,255,255,0.8);
+        max-width: 320px;
+        margin: 0 auto;
+    }
 
-.actions{display:grid;gap:10px;margin-top:18px}
-.button{
-  display:block;padding:15px 18px;border-radius:12px;text-align:center;
-  font-size:14px;font-weight:700;cursor:pointer;border:none;font-family:inherit;
-  transition:transform var(--transition),box-shadow var(--transition),background var(--transition);
-}
-.button:hover{transform:translateY(-1px)}
-.button:focus-visible{outline:2px solid var(--gold-light);outline-offset:3px}
-.whatsapp{color:#062714;background:var(--green)}
-.whatsapp:hover{background:#1EBE57;box-shadow:0 8px 25px rgba(37,211,102,.4)}
-.save{color:var(--navy);background:var(--gold)}
-.save:hover{background:var(--gold-light);box-shadow:0 8px 25px rgba(212,175,55,.4)}
+    /* ==========================================
+       MAIN CARD BODY
+       ========================================== */
+    .card-body {
+        background: #FAFAFA; /* Homepage off-white */
+        color: var(--text-body);
+        padding: 2rem 1.5rem;
+        border-radius: 0 0 24px 24px;
+    }
 
-.qr-block{
-  margin-top:22px;padding:18px;border:1px solid rgba(212,175,55,.35);
-  border-radius:14px;background:rgba(255,255,255,.04);text-align:center;
-}
-.qr-block h2{
-  margin:0 0 12px;color:var(--gold);font-size:11px;font-weight:700;
-  letter-spacing:.16em;text-transform:uppercase;
-}
-.qr-frame{
-  display:inline-block;padding:12px;border-radius:10px;background:var(--white);
-  box-shadow:0 6px 20px rgba(0,0,0,.25);
-}
-.qr-frame img{display:block;width:180px;height:180px}
-.qr-caption{margin:12px 0 0;color:#C9D4E3;font-size:12px;line-height:1.5}
+    .section-header {
+        text-align: center;
+        margin-bottom: 1.5rem;
+    }
+    .section-label {
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        font-size: 0.75rem;
+        font-weight: 700;
+        color: var(--blue);
+        display: block;
+        margin-bottom: 0.25rem;
+    }
+    .section-title {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--text-heading);
+    }
 
-footer{
-  padding:18px 24px 22px;border-top:1px solid rgba(139,165,196,.18);
-  color:var(--blue);text-align:center;font-size:11px;line-height:1.6;
-}
-footer a{color:var(--gold)}
-footer a:hover{text-decoration:underline}
+    /* SERVICES (Mini Homepage Cards) */
+    .services-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.75rem;
+        margin-bottom: 2.5rem;
+    }
+    .service-card {
+        background: var(--white);
+        border: 1px solid var(--gray-200);
+        border-radius: 8px;
+        padding: 1rem;
+        transition: all var(--transition);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .service-card:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-lg);
+        border-color: var(--blue);
+    }
+    .service-card h3 {
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: var(--text-heading);
+        line-height: 1.3;
+    }
 
-@media(max-width:390px){
-  .services{grid-template-columns:1fr}
-  header{padding-inline:20px}
-  .content{padding-inline:20px}
-  .qr-frame img{width:150px;height:150px}
-}
-@media(prefers-reduced-motion:reduce){
-  *{animation-duration:.01ms!important;transition-duration:.01ms!important}
-}
+    /* CONTACT LIST */
+    .contact-list {
+        display: grid;
+        gap: 0.75rem;
+        margin-bottom: 2rem;
+    }
+    .contact-item {
+        display: flex;
+        align-items: center;
+        background: var(--white);
+        border: 1px solid var(--gray-200);
+        border-radius: 8px;
+        padding: 0.9rem 1rem;
+        transition: all var(--transition);
+        text-decoration: none;
+        color: var(--text-heading);
+    }
+    .contact-item:hover {
+        border-color: var(--blue);
+        box-shadow: 0 4px 12px rgba(10,26,58,0.05);
+        transform: translateX(2px);
+    }
+    .contact-icon {
+        width: 20px;
+        height: 20px;
+        color: var(--blue);
+        margin-right: 1rem;
+        flex-shrink: 0;
+    }
+    .contact-text {
+        flex-grow: 1;
+    }
+    .contact-label {
+        display: block;
+        font-size: 0.65rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--blue);
+        margin-bottom: 0.1rem;
+    }
+    .contact-value {
+        font-size: 0.9rem;
+        font-weight: 500;
+    }
+
+    /* ACTIONS & BUTTONS */
+    .actions {
+        display: grid;
+        gap: 0.75rem;
+        margin-bottom: 2rem;
+    }
+    .btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.9rem 1.5rem;
+        border-radius: 6px;
+        font-size: 0.95rem;
+        font-weight: 600;
+        transition: all var(--transition);
+        text-align: center;
+        cursor: pointer;
+        border: none;
+    }
+    .btn-whatsapp {
+        background: var(--green);
+        color: var(--white);
+        box-shadow: 0 4px 15px rgba(37,211,102,0.3);
+    }
+    .btn-whatsapp:hover {
+        background: #1EBE57;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(37,211,102,0.4);
+    }
+    .btn-gold {
+        background: var(--gold);
+        color: var(--navy);
+        box-shadow: 0 4px 15px rgba(212,175,55,0.3);
+    }
+    .btn-gold:hover {
+        background: var(--gold-light);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(212,175,55,0.4);
+    }
+    .btn svg {
+        width: 18px;
+        height: 18px;
+        margin-right: 0.5rem;
+    }
+
+    /* QR CODE BLOCK */
+    .qr-block {
+        background: var(--white);
+        border: 1px solid var(--gray-200);
+        border-radius: 12px;
+        padding: 1.5rem;
+        text-align: center;
+        box-shadow: var(--shadow-lg);
+    }
+    .qr-title {
+        font-size: 0.8rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        color: var(--navy);
+        letter-spacing: 0.1em;
+        margin-bottom: 1rem;
+    }
+    .qr-frame {
+        display: inline-block;
+        padding: 0.5rem;
+        background: var(--white);
+        border-radius: 8px;
+        border: 1px solid var(--gray-200);
+    }
+    .qr-frame img {
+        width: 140px;
+        height: 140px;
+        display: block;
+    }
+    .qr-caption {
+        font-size: 0.75rem;
+        color: var(--text-body);
+        margin-top: 0.8rem;
+    }
+
+    /* FOOTER */
+    .card-footer {
+        text-align: center;
+        padding: 1.5rem;
+        font-size: 0.75rem;
+        color: rgba(255,255,255,0.5);
+        background: var(--navy);
+        border-radius: 0 0 24px 24px;
+    }
+    .card-footer a {
+        color: var(--gold);
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    .reveal {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: all 0.6s ease;
+    }
+    .reveal.visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    @media (max-width: 390px) {
+        .services-grid { grid-template-columns: 1fr; }
+        .hero-title { font-size: 1.2rem; }
+    }
 </style>
 </head>
 <body>
-<main class="card">
-  <header>
-    <img class="logo" src="hafa-logo-transparent.png.PNG" alt="HANGZHOU HAFA TRADING CO., LTD. logo">
-    <p class="eyebrow">Your trusted China–Africa trade partner</p>
-    <h1>HANGZHOU HAFA TRADING CO., LTD.</h1>
-    <p class="tagline">Connecting businesses. Sourcing with confidence. Moving trade forward.</p>
-    <div class="gold-line" aria-hidden="true"></div>
-  </header>
 
-  <section class="content" aria-label="Company information">
-    <h2 class="section-title">Our Services</h2>
-    <ul class="services">
-      <li>International Shipping &amp; Logistics</li>
-      <li>Product Sourcing</li>
-      <li>Factory Verification &amp; Quality Inspection</li>
-      <li>Business Consulting &amp; Market Access</li>
-    </ul>
+<main class="card-container" style="max-width: 480px; margin: 0 auto; background: var(--navy); border-radius: 24px; box-shadow: var(--shadow-xl); overflow: hidden; margin-top: 20px; margin-bottom: 20px;">
 
-    <h2 class="section-title">Get in Touch</h2>
-    <div class="contact-list">
-      <a class="contact-link" href="tel:+8615168480830"><span>Phone / WhatsApp</span>+86 151 6848 0830</a>
-      <a class="contact-link" href="tel:+8615168475954"><span>Second Phone</span>+86 151 6847 5954</a>
-      <a class="contact-link" href="mailto:info@hangzhouhafatradingco.ltd"><span>Email</span>info@hangzhouhafatradingco.ltd</a>
-      <a class="contact-link" href="https://hangzhouhafatradingco.ltd" target="_blank" rel="noopener"><span>Website</span>hangzhouhafatradingco.ltd</a>
-      <a class="contact-link" href="https://www.google.com/maps/search/?api=1&query=Yongtaifeng+Plaza+Building+1+Room+1112+Xiaoshan+District+Hangzhou+China" target="_blank" rel="noopener">
-        <span>Business Address</span>
-        萧山区经济技术开发区永泰丰广场1幢1112室<br>
-        Yongtaifeng Plaza, Building 1, Room 1112, Xiaoshan District, Hangzhou, Zhejiang, China
-      </a>
-    </div>
+    <!-- HERO HEADER (Homepage Style) -->
+    <header class="card-hero">
+        <div class="route-animation" aria-hidden="true">
+            <div class="route-line"></div>
+            <div class="route-dot"></div>
+            <div class="route-line"></div>
+        </div>
+        
+        <div class="hero-content">
+            <img class="logo" src="hafa-logo-transparent.png.PNG" alt="Hangzhou Hafa Trading Co., Ltd. Logo">
+            <h1 class="hero-title">HANGZHOU HAFA TRADING</h1>
+            <div class="hero-badge">China–Africa Business Partner</div>
+            <p class="hero-tagline">Connecting businesses. Sourcing with confidence. Moving trade forward.</p>
+        </div>
+    </header>
 
-    <div class="actions">
-      <a class="button whatsapp" href="https://wa.me/8615168480830" target="_blank" rel="noopener">Chat with us on WhatsApp</a>
-      <a class="button save" href="contact.vcf" download="Hangzhou-Hafa-Contact.vcf">Save Contact</a>
-    </div>
+    <!-- MAIN BODY (Homepage Off-White Style) -->
+    <section class="card-body">
+        
+        <!-- SERVICES -->
+        <div class="reveal">
+            <div class="section-header">
+                <span class="section-label">Our Services</span>
+                <h2 class="section-title">Comprehensive Solutions</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card"><h3>International Shipping & Logistics</h3></div>
+                <div class="service-card"><h3>Product Sourcing</h3></div>
+                <div class="service-card"><h3>Factory Verification & Quality Inspection</h3></div>
+                <div class="service-card"><h3>Business Consulting & Market Access</h3></div>
+            </div>
+        </div>
 
-    <div class="qr-block" aria-label="QR code linking to this contact card">
-      <h2>Scan to Share This Card</h2>
-      <div class="qr-frame">
-        <img src="contact-card-qr.svg" alt="QR code linking to the HANGZHOU HAFA contact card" width="180" height="180">
-      </div>
-      <p class="qr-caption">Point your phone camera at the code to open this contact card.</p>
-    </div>
-  </section>
+        <!-- CONTACT INFO -->
+        <div class="reveal">
+            <div class="section-header">
+                <span class="section-label">Get in Touch</span>
+                <h2 class="section-title">Contact Information</h2>
+            </div>
+            
+            <div class="contact-list">
+                <a href="tel:+8615168480830" class="contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <div class="contact-text">
+                        <span class="contact-label">Phone / WhatsApp</span>
+                        <span class="contact-value">+86 151 6848 0830</span>
+                    </div>
+                </a>
 
-  <footer>
-    HANGZHOU HAFA TRADING CO., LTD.<br>
-    <a href="https://hangzhouhafatradingco.ltd" target="_blank" rel="noopener">hangzhouhafatradingco.ltd</a>
-  </footer>
+                <a href="tel:+8615168475954" class="contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <div class="contact-text">
+                        <span class="contact-label">Second Phone</span>
+                        <span class="contact-value">+86 151 6847 5954</span>
+                    </div>
+                </a>
+
+                <a href="mailto:info@hangzhouhafatradingco.ltd" class="contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+                    <div class="contact-text">
+                        <span class="contact-label">Email</span>
+                        <span class="contact-value">info@hangzhouhafatradingco.ltd</span>
+                    </div>
+                </a>
+
+                <a href="https://www.google.com/maps/search/?api=1&query=Yongtaifeng+Plaza+Building+1+Room+1112+Xiaoshan+District+Hangzhou+China" target="_blank" rel="noopener" class="contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <div class="contact-text">
+                        <span class="contact-label">Business Address</span>
+                        <span class="contact-value">Yongtaifeng Plaza, Xiaoshan District, Hangzhou</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <!-- ACTIONS -->
+        <div class="actions reveal">
+            <a href="https://wa.me/8615168480830" target="_blank" rel="noopener" class="btn btn-whatsapp">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Chat on WhatsApp
+            </a>
+            <a href="contact.vcf" download="Hangzhou-Hafa-Contact.vcf" class="btn btn-gold">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+                Save Contact (.vcf)
+            </a>
+        </div>
+
+        <!-- QR BLOCK -->
+        <div class="qr-block reveal">
+            <div class="qr-title">Scan to Share This Card</div>
+            <div class="qr-frame">
+                <!-- Replace the src below with the QR code you downloaded -->
+                <img src="contact-card-qr.svg" alt="QR Code">
+            </div>
+            <p class="qr-caption">Point your phone camera here to open this digital card instantly.</p>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="card-footer">
+        HANGZHOU HAFA TRADING CO., LTD.<br>
+        <a href="https://hangzhouhafatradingco.ltd" target="_blank">hangzhouhafatradingco.ltd</a>
+    </footer>
+
 </main>
+
+<script>
+    // Scroll Reveal Animation (Matches Homepage)
+    const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                revealObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+</script>
+
 </body>
 </html>
